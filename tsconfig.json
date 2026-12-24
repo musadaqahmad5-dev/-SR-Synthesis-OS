@@ -1,0 +1,440 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@sr/shared-types": [
+        "./packages/shared-types/src/index.ts"
+      ],
+      "@sr/shared-types/*": [
+        "./packages/shared-types/src/*"
+      ],
+      "@sr/reality-core": [
+        "./packages/reality-core/src/index.ts"
+      ],
+      "@sr/reality-core/*": [
+        "./packages/reality-core/src/*"
+      ],
+      "@sr/memory-engine": [
+        "./packages/memory-engine/src/index.ts"
+      ],
+      "@sr/memory-engine/*": [
+        "./packages/memory-engine/src/*"
+      ],
+      "@sr/agent-runtime": [
+        "./packages/agent-runtime/src/index.ts"
+      ],
+      "@sr/agent-runtime/*": [
+        "./packages/agent-runtime/src/*"
+      ],
+      "@sr/reasoning-engine": [
+        "./packages/reasoning-engine/src/index.ts"
+      ],
+      "@sr/reasoning-engine/*": [
+        "./packages/reasoning-engine/src/*"
+      ],
+      "@sr/mathematical-intelligence-engine": [
+        "./packages/mathematical-intelligence-engine/src/index.ts"
+      ],
+      "@sr/mathematical-intelligence-engine/*": [
+        "./packages/mathematical-intelligence-engine/src/*"
+      ],
+      "@sr/causal-intelligence-engine": [
+        "./packages/causal-intelligence-engine/src/index.ts"
+      ],
+      "@sr/causal-intelligence-engine/*": [
+        "./packages/causal-intelligence-engine/src/*"
+      ],
+      "@sr/causal-reasoning-engine": [
+        "./packages/causal-reasoning-engine/src/index.ts"
+      ],
+      "@sr/causal-reasoning-engine/*": [
+        "./packages/causal-reasoning-engine/src/*"
+      ],
+      "@sr/simulation-predictive-engine": [
+        "./packages/simulation-predictive-engine/src/index.ts"
+      ],
+      "@sr/simulation-predictive-engine/*": [
+        "./packages/simulation-predictive-engine/src/*"
+      ],
+      "@sr/evaluation-intelligence-engine": [
+        "./packages/evaluation-intelligence-engine/src/index.ts"
+      ],
+      "@sr/evaluation-intelligence-engine/*": [
+        "./packages/evaluation-intelligence-engine/src/*"
+      ],
+      "@sr/execution-intelligence-engine": [
+        "./packages/execution-intelligence-engine/src/index.ts"
+      ],
+      "@sr/execution-intelligence-engine/*": [
+        "./packages/execution-intelligence-engine/src/*"
+      ],
+      "@sr/topological-intelligence-engine": [
+        "./packages/topological-intelligence-engine/src/index.ts"
+      ],
+      "@sr/topological-intelligence-engine/*": [
+        "./packages/topological-intelligence-engine/src/*"
+      ],
+      "@sr/thermodynamic-intelligence-engine": [
+        "./packages/thermodynamic-intelligence-engine/src/index.ts"
+      ],
+      "@sr/thermodynamic-intelligence-engine/*": [
+        "./packages/thermodynamic-intelligence-engine/src/*"
+      ],
+      "@sr/cybernetic-homeostasis-engine": [
+        "./packages/cybernetic-homeostasis-engine/src/index.ts"
+      ],
+      "@sr/cybernetic-homeostasis-engine/*": [
+        "./packages/cybernetic-homeostasis-engine/src/*"
+      ],
+      "@sr/semantic-compression-engine": [
+        "./packages/semantic-compression-engine/src/index.ts"
+      ],
+      "@sr/semantic-compression-engine/*": [
+        "./packages/semantic-compression-engine/src/*"
+      ],
+      "@sr/relativistic-spacetime-engine": [
+        "./packages/relativistic-spacetime-engine/src/index.ts"
+      ],
+      "@sr/relativistic-spacetime-engine/*": [
+        "./packages/relativistic-spacetime-engine/src/*"
+      ],
+      "@sr/universal-intelligence-orchestrator": [
+        "./packages/universal-intelligence-orchestrator/src/index.ts"
+      ],
+      "@sr/universal-intelligence-orchestrator/*": [
+        "./packages/universal-intelligence-orchestrator/src/*"
+      ],
+      "@sr/civilization-memory-engine": [
+        "./packages/civilization-memory-engine/src/index.ts"
+      ],
+      "@sr/civilization-memory-engine/*": [
+        "./packages/civilization-memory-engine/src/*"
+      ],
+      "@sr/civilization-simulation-engine": [
+        "./packages/civilization-simulation-engine/src/index.ts"
+      ],
+      "@sr/civilization-simulation-engine/*": [
+        "./packages/civilization-simulation-engine/src/*"
+      ],
+      "@sr/civilization-governance-engine": [
+        "./packages/civilization-governance-engine/src/index.ts"
+      ],
+      "@sr/civilization-governance-engine/*": [
+        "./packages/civilization-governance-engine/src/*"
+      ],
+      "@sr/civilization-economy-engine": [
+        "./packages/civilization-economy-engine/src/index.ts"
+      ],
+      "@sr/civilization-economy-engine/*": [
+        "./packages/civilization-economy-engine/src/*"
+      ],
+      "@sr/civilization-science-engine": [
+        "./packages/civilization-science-engine/src/index.ts"
+      ],
+      "@sr/civilization-science-engine/*": [
+        "./packages/civilization-science-engine/src/*"
+      ],
+      "@sr/civilization-technology-engine": [
+        "./packages/civilization-technology-engine/src/index.ts"
+      ],
+      "@sr/civilization-technology-engine/*": [
+        "./packages/civilization-technology-engine/src/*"
+      ],
+      "@sr/planetary-intelligence-engine": [
+        "./packages/planetary-intelligence-engine/src/index.ts"
+      ],
+      "@sr/planetary-intelligence-engine/*": [
+        "./packages/planetary-intelligence-engine/src/*"
+      ],
+      "@sr/stellar-intelligence-engine": [
+        "./packages/stellar-intelligence-engine/src/index.ts"
+      ],
+      "@sr/stellar-intelligence-engine/*": [
+        "./packages/stellar-intelligence-engine/src/*"
+      ],
+      "@sr/galactic-intelligence-engine": [
+        "./packages/galactic-intelligence-engine/src/index.ts"
+      ],
+      "@sr/galactic-intelligence-engine/*": [
+        "./packages/galactic-intelligence-engine/src/*"
+      ],
+      "@sr/universal-intelligence-engine": [
+        "./packages/universal-intelligence-engine/src/index.ts"
+      ],
+      "@sr/universal-intelligence-engine/*": [
+        "./packages/universal-intelligence-engine/src/*"
+      ],
+      "@sr/knowledge-intelligence-engine": [
+        "./packages/knowledge-intelligence-engine/src/index.ts"
+      ],
+      "@sr/knowledge-intelligence-engine/*": [
+        "./packages/knowledge-intelligence-engine/src/*"
+      ],
+      "@sr/knowledge-graph-engine": [
+        "./packages/knowledge-graph-engine/src/index.ts"
+      ],
+      "@sr/knowledge-graph-engine/*": [
+        "./packages/knowledge-graph-engine/src/*"
+      ],
+      "@sr/reality-query-engine": [
+        "./packages/reality-query-engine/src/index.ts"
+      ],
+      "@sr/reality-query-engine/*": [
+        "./packages/reality-query-engine/src/*"
+      ],
+      "@sr/simulation-intelligence-engine": [
+        "./packages/simulation-intelligence-engine/src/index.ts"
+      ],
+      "@sr/simulation-intelligence-engine/*": [
+        "./packages/simulation-intelligence-engine/src/*"
+      ],
+      "@sr/decision-intelligence-engine": [
+        "./packages/decision-intelligence-engine/src/index.ts"
+      ],
+      "@sr/decision-intelligence-engine/*": [
+        "./packages/decision-intelligence-engine/src/*"
+      ],
+      "@sr/governance-intelligence-engine": [
+        "./packages/governance-intelligence-engine/src/index.ts"
+      ],
+      "@sr/governance-intelligence-engine/*": [
+        "./packages/governance-intelligence-engine/src/*"
+      ],
+      "@sr/execution-intelligence-engine": [
+        "./packages/execution-intelligence-engine/src/index.ts"
+      ],
+      "@sr/execution-intelligence-engine/*": [
+        "./packages/execution-intelligence-engine/src/*"
+      ],
+      "@sr/observability-intelligence-engine": [
+        "./packages/observability-intelligence-engine/src/index.ts"
+      ],
+      "@sr/observability-intelligence-engine/*": [
+        "./packages/observability-intelligence-engine/src/*"
+      ],
+      "@sr/intelligence-orchestrator": [
+        "./packages/intelligence-orchestrator/src/index.ts"
+      ],
+      "@sr/intelligence-orchestrator/*": [
+        "./packages/intelligence-orchestrator/src/*"
+      ],
+      "@sr/persistence-adapter": [
+        "./packages/persistence-adapter/src/index.ts"
+      ],
+      "@sr/persistence-adapter/*": [
+        "./packages/persistence-adapter/src/*"
+      ],
+      "@sr/distributed-transport": [
+        "./packages/distributed-transport/src/index.ts"
+      ],
+      "@sr/distributed-transport/*": [
+        "./packages/distributed-transport/src/*"
+      ],
+      "@sr/discovery-registry": [
+        "./packages/discovery-registry/src/index.ts"
+      ],
+      "@sr/discovery-registry/*": [
+        "./packages/discovery-registry/src/*"
+      ],
+      "@sr/identity-security-engine": [
+        "./packages/identity-security-engine/src/index.ts"
+      ],
+      "@sr/identity-security-engine/*": [
+        "./packages/identity-security-engine/src/*"
+      ],
+      "@sr/api-gateway": [
+        "./packages/api-gateway/src/index.ts"
+      ],
+      "@sr/api-gateway/*": [
+        "./packages/api-gateway/src/*"
+      ],
+      "@sr/sdk-typescript": [
+        "./packages/sdk-typescript/src/index.ts"
+      ],
+      "@sr/sdk-typescript/*": [
+        "./packages/sdk-typescript/src/*"
+      ],
+      "@sr/universal-intelligence-agent": [
+        "./packages/universal-intelligence-agent/src/index.ts"
+      ],
+      "@sr/universal-intelligence-agent/*": [
+        "./packages/universal-intelligence-agent/src/*"
+      ],
+      "@sr/observability-intelligence-engine": [
+        "./packages/observability-intelligence-engine/src/index.ts"
+      ],
+      "@sr/observability-intelligence-engine/*": [
+        "./packages/observability-intelligence-engine/src/*"
+      ],
+      "@sr/civilization-intelligence-engine": [
+        "./packages/civilization-intelligence-engine/src/index.ts"
+      ],
+      "@sr/civilization-intelligence-engine/*": [
+        "./packages/civilization-intelligence-engine/src/*"
+      ],
+      "@sr/planetary-intelligence-engine": [
+        "./packages/planetary-intelligence-engine/src/index.ts"
+      ],
+      "@sr/planetary-intelligence-engine/*": [
+        "./packages/planetary-intelligence-engine/src/*"
+      ],
+      "@sr/mathematical-intelligence-foundation": [
+        "./packages/mathematical-intelligence-foundation/src/index.ts"
+      ],
+      "@sr/mathematical-intelligence-foundation/*": [
+        "./packages/mathematical-intelligence-foundation/src/*"
+      ],
+      "@sr/graph-intelligence-engine": [
+        "./packages/graph-intelligence-engine/src/index.ts"
+      ],
+      "@sr/graph-intelligence-engine/*": [
+        "./packages/graph-intelligence-engine/src/*"
+      ],
+      "@sr/temporal-intelligence-engine": [
+        "./packages/temporal-intelligence-engine/src/index.ts"
+      ],
+      "@sr/temporal-intelligence-engine/*": [
+        "./packages/temporal-intelligence-engine/src/*"
+      ],
+      "@sr/emergence-intelligence-engine": [
+        "./packages/emergence-intelligence-engine/src/index.ts"
+      ],
+      "@sr/emergence-intelligence-engine/*": [
+        "./packages/emergence-intelligence-engine/src/*"
+      ],
+      "@sr/adaptive-intelligence-engine": [
+        "./packages/adaptive-intelligence-engine/src/index.ts"
+      ],
+      "@sr/adaptive-intelligence-engine/*": [
+        "./packages/adaptive-intelligence-engine/src/*"
+      ],
+      "@sr/unified-graph-reality-engine": [
+        "./packages/unified-graph-reality-engine/src/index.ts"
+      ],
+      "@sr/unified-graph-reality-engine/*": [
+        "./packages/unified-graph-reality-engine/src/*"
+      ],
+      "@sr/cognitive-intelligence-engine": [
+        "./packages/cognitive-intelligence-engine/src/index.ts"
+      ],
+      "@sr/cognitive-intelligence-engine/*": [
+        "./packages/cognitive-intelligence-engine/src/*"
+      ],
+      "@sr/meta-intelligence-engine": [
+        "./packages/meta-intelligence-engine/src/index.ts"
+      ],
+      "@sr/meta-intelligence-engine/*": [
+        "./packages/meta-intelligence-engine/src/*"
+      ],
+      "@sr/kernel-runtime": [
+        "./packages/kernel-runtime/src/index.ts"
+      ],
+      "@sr/kernel-runtime/*": [
+        "./packages/kernel-runtime/src/*"
+      ],
+      "@sr/engine-runtime": [
+        "./packages/engine-runtime/src/index.ts"
+      ],
+      "@sr/engine-runtime/*": [
+        "./packages/engine-runtime/src/*"
+      ],
+      "@sr/capability-runtime": [
+        "./packages/capability-runtime/src/index.ts"
+      ],
+      "@sr/capability-runtime/*": [
+        "./packages/capability-runtime/src/*"
+      ],
+      "@sr/runtime-scheduler": [
+        "./packages/runtime-scheduler/src/index.ts"
+      ],
+      "@sr/runtime-scheduler/*": [
+        "./packages/runtime-scheduler/src/*"
+      ],
+      "@sr/intelligence-bus": [
+        "./packages/intelligence-bus/src/index.ts"
+      ],
+      "@sr/intelligence-bus/*": [
+        "./packages/intelligence-bus/src/*"
+      ],
+      "@sr/workflow-runtime": [
+        "./packages/workflow-runtime/src/index.ts"
+      ],
+      "@sr/workflow-runtime/*": [
+        "./packages/workflow-runtime/src/*"
+      ],
+      "@sr/system-integration-engine": [
+        "./packages/system-integration-engine/src/index.ts"
+      ],
+      "@sr/system-integration-engine/*": [
+        "./packages/system-integration-engine/src/*"
+      ],
+      "@sr/boot-loader": [
+        "./packages/boot-loader/src/index.ts"
+      ],
+      "@sr/boot-loader/*": [
+        "./packages/boot-loader/src/*"
+      ],
+      "@sr/resource-runtime-manager": [
+        "./packages/resource-runtime-manager/src/index.ts"
+      ],
+      "@sr/resource-runtime-manager/*": [
+        "./packages/resource-runtime-manager/src/*"
+      ],
+      "@sr/distributed-runtime-cluster": [
+        "./packages/distributed-runtime-cluster/src/index.ts"
+      ],
+      "@sr/distributed-runtime-cluster/*": [
+        "./packages/distributed-runtime-cluster/src/*"
+      ],
+      "@sr/agent-society-runtime": [
+        "./packages/agent-society-runtime/src/index.ts"
+      ],
+      "@sr/agent-society-runtime/*": [
+        "./packages/agent-society-runtime/src/*"
+      ],
+      "@sr/plugin-runtime": [
+        "./packages/plugin-runtime/src/index.ts"
+      ],
+      "@sr/plugin-runtime/*": [
+        "./packages/plugin-runtime/src/*"
+      ],
+      "@sr/validation-suite": [
+        "./packages/validation-suite/src/index.ts"
+      ],
+      "@sr/validation-suite/*": [
+        "./packages/validation-suite/src/*"
+      ],
+      "@sr/integration-test-framework": [
+        "./packages/integration-test-framework/src/index.ts"
+      ],
+      "@sr/integration-test-framework/*": [
+        "./packages/integration-test-framework/src/*"
+      ],
+      "@sr/system-certification": [
+        "./packages/system-certification/src/index.ts"
+      ],
+      "@sr/system-certification/*": [
+        "./packages/system-certification/src/*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  }
+}
